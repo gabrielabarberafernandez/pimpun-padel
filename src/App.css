@@ -1,0 +1,172 @@
+:root {
+  --azul-rolex: #001a33;
+  --azul-oscuro: #000b14;
+  --gris-plata: #c0c0c0;
+  --blanco: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--azul-rolex);
+  color: white;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Splash Screen Azul */
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  background-color: var(--azul-rolex);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-splash { width: 250px; }
+
+/* Contenedor Principal */
+.main-app {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* HERO (Video + Contador) */
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+  z-index: 0;
+}
+
+.hero-content-wrapper {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.logo-main { width: 180px; margin-bottom: 20px; }
+
+.title { 
+  font-weight: 200; 
+  letter-spacing: 10px; 
+  font-size: clamp(1.5rem, 5vw, 3rem);
+}
+
+/* CONTADOR HORIZONTAL */
+.countdown {
+  display: flex;
+  flex-direction: row; /* En línea */
+  justify-content: center;
+  gap: 30px;
+  margin: 40px 0;
+}
+
+.time-box span {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 100;
+  display: block;
+}
+
+.time-box label {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: var(--gris-plata);
+}
+
+/* FORMULARIO CENTRADO */
+.form-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.form-container {
+  background: var(--azul-rolex);
+  padding: 40px;
+  border: 1px solid var(--gris-plata);
+  width: 100%;
+  max-width: 500px;
+}
+
+.form-group { margin-bottom: 20px; text-align: left; }
+
+.form-group label { display: block; color: var(--gris-plata); font-size: 0.8rem; margin-bottom: 5px; }
+
+.form-group input, .form-group select {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--gris-plata);
+  color: gray !important; /* Letras blancas para leer bien */
+  padding: 10px 0;
+  outline: none;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 15px;
+  background: white;
+  color: var(--azul-rolex);
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+
+.btn-rsvp {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 15px 40px;
+  cursor: pointer;
+  letter-spacing: 3px;
+}
+
+/* GALERIA */
+.gallery-wrapper {
+  padding: 60px 20px;
+  background-color: var(--azul-rolex);
+  width: 100%;
+  text-align: center;
+}
+
+.btn-drive {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid var(--gris-plata);
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  letter-spacing: 2px;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+.btn-drive:hover {
+  background: white;
+  color: var(--azul-rolex);
+}
+
+
+
+.footer-site { padding: 40px; color: #666; font-size: 0.8rem; }
