@@ -59,7 +59,7 @@ function App() {
     <>
       {loading && (
         <div className="splash-screen">
-          <img src="/logo.jpg" className="logo-splash" alt="PimPun Padel" />
+          <img src="/logo.jpg" className="logo-splash" alt="PimPumPadel" />
         </div>
       )}
 
@@ -70,7 +70,7 @@ function App() {
           </video>
           
           <div className="hero-content-wrapper">
-            <img src="/logo.jpg" className="logo-main" alt="PimPun Padel" />
+            <img src="/logo.jpg" className="logo-main" alt="PimPumPadel" />
             <h1 className="title">ANDONI'S BIRTHDAY</h1>
             <p className="subtitle">THE PÁDEL PARTY EXPERIENCE</p>
             
@@ -141,7 +141,7 @@ function App() {
         )}
 
        <section className="gallery-wrapper">
-          <h2 className="gallery-title">MOMENTOS PIMPUN</h2>
+          <h2 className="gallery-title">MOMENTOS PIMPUM</h2>
           <p style={{color: '#c0c0c0', marginBottom: '20px'}}>Comparte tus fotos del torneo en nuestra carpeta compartida</p>
           <a 
           href="https://drive.google.com/drive/folders/1sRmmhwrISYjFHoOqA0-dfwlJlMLdjRSQ?usp=sharing" 
@@ -154,7 +154,7 @@ function App() {
         </section>
         
         <footer className="footer-site">
-          EST. 2026 • PIMPUN PÁDEL
+          EST. 2026 • PIMPUMPÁDEL
         </footer>
       </main>
     </>
